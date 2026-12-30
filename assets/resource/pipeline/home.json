@@ -15,6 +15,44 @@
         },
         "action": {
             "type": "DoNothing"
+        },
+        "next": "ClickSortie" //识别成功后，执行的下一个节点
+    },
+    "ClickSortie": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1232,
+                    541,
+                    46,
+                    123
+                ],
+                "template": "Common/sortie.png",
+                "threshold": 0.9
+            }
+        },
+        "action": {
+            "type": "Click" //agent点击操作
+        },
+        "next": "ClickSortieType"
+    },
+    "ClickSortieType": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1043,
+                    535,
+                    147,
+                    112
+                ],
+                "template": "Common/sortie_type.png",
+                "threshold": 0.9
+            }
+        },
+        "action": {
+            "type": "Click" //agent点击操作
         }
     }
 }
