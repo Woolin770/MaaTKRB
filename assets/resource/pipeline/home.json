@@ -1,0 +1,20 @@
+{
+    "DetectHome": { // 节点名
+        "recognition": { // 识别条件
+            "type": "TemplateMatch", // 识别方式是“找图”
+            "param": {
+                "roi": [
+                    0,
+                    0,
+                    120,
+                    110
+                ], //该区域内查找图片
+                "template": "Common/home.png", //模板图片路径
+                "threshold": 0.9 //匹配阈值，范围[0,1]，越大越严格
+            }
+        },
+        "action": {
+            "type": "DoNothing"
+        }
+    }
+}

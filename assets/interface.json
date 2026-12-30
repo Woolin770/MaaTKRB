@@ -81,6 +81,10 @@
         {
             "name": "自定义识别与动作示例",
             "entry": "FindSmallestNumber"
+        },
+        {
+            "name": "识别本丸",
+            "entry": "DetectHome"
         }
     ],
     "option": {
