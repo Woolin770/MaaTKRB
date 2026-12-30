@@ -23,36 +23,42 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    1232,
-                    541,
-                    46,
-                    123
+                    1140,
+                    460,
+                    140,
+                    260
                 ],
                 "template": "Common/sortie.png",
                 "threshold": 0.9
             }
         },
         "action": {
-            "type": "Click" //agent点击操作
+            "type": "Click",
+            "param": {
+                "target": true,
+                "target_method": "Center"
+            }
         },
-        "next": "ClickSortieType"
+        "next": [
+            "ClickSortieType"
+        ]
     },
     "ClickSortieType": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    1043,
-                    535,
-                    147,
-                    112
+                    1000,
+                    480,
+                    200,
+                    170
                 ],
                 "template": "Common/sortie_type.png",
                 "threshold": 0.9
             }
         },
         "action": {
-            "type": "Click" //agent点击操作
+            "type": "Click"
         }
     }
 }
