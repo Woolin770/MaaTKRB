@@ -23,10 +23,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    1140,
-                    460,
-                    140,
-                    260
+                    1198,
+                    537,
+                    93,
+                    137
                 ],
                 "template": "Common/sortie.png",
                 "threshold": 0.9
@@ -59,6 +59,57 @@
         },
         "action": {
             "type": "Click"
+        },
+        "timeout": 60000,
+        "next": [
+            "ClickMapConfirm"
+        ]
+    },
+    "ClickMapConfirm": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1080,
+                    590,
+                    200,
+                    130
+                ],
+                "template": "Common/map_confirm.png",
+                "threshold": 0.9
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": true,
+                "target_method": "Center"
+            }
+        },
+        "next": [
+            "ClickTeamSelect"
+        ]
+    },
+    "ClickTeamSelect": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1080,
+                    590,
+                    200,
+                    130
+                ],
+                "template": "Common/team_select.png",
+                "threshold": 0.9
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": true,
+                "target_method": "Center"
+            }
         }
     }
 }
